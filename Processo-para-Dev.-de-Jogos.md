@@ -1,9 +1,9 @@
 # 1) Contexto Inicial:
 
-## 1.1) Proposta:
-A proposta e análise de contexto para um novo jogo envolvem a definição das expectativas, seja individualmente ou em grupo, com o objetivo de criar um conceito sólido para o jogo. Esse processo inclui uma análise de um segmento específico do público-alvo, identificando as habilidades que serão trabalhadas, o estilo e o contexto desejados, além de determinar a tecnologia mais adequada para o desenvolvimento.
+**1.1) Proposta:**
+> A proposta e análise de contexto para um novo jogo envolvem a definição das expectativas, seja individualmente ou em grupo, com o objetivo de criar um conceito sólido para o jogo. Esse processo inclui uma análise de um segmento específico do público-alvo, identificando as habilidades que serão trabalhadas, o estilo e o contexto desejados, além de determinar a tecnologia mais adequada para o desenvolvimento.
 
-Essa proposta geralmente é iniciada por um membro do time de gamificação ou do time científico e é discutida em uma reunião inicial (daily) com o restante da equipe.
+> Essa proposta geralmente é iniciada por um membro do time de gamificação ou do time científico e é discutida em uma reunião inicial (daily) com o restante da equipe.
 
 ## 1.2) Ambiente de compartilhamento do projeto:
 Etapa destinada à criação da pasta de compartilhamento interno do projeto na nuvem (Google Drive), com a respectiva estrutura e documentos modelo:

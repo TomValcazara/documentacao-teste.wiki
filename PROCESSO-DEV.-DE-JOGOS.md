@@ -167,9 +167,9 @@
 > Etapa destinada para a homologação do jogo no ambiente de testes controlado. O jogo deverá receber a aprovação pelo time de QA, e do time técnico-científico para prosseguir.
 
 > * a) Homologação de QA:
-> > Testes finais de comportamento do jogo dentro do ambiente de homologação da plataforma, como medalhas, banners de lançamento, e salvamento de dados.
+> > > Testes finais de comportamento do jogo dentro do ambiente de homologação da plataforma, como medalhas, banners de lançamento, e salvamento de dados.
 > * b) Homologação técnica-científica:
-> > Verificação final da estrutura de textos informativos no ambiente de homologação.
+> > > Verificação final da estrutura de textos informativos no ambiente de homologação.
 
 ***
 

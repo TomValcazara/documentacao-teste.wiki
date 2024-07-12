@@ -14,7 +14,7 @@
 ***
 
 # 2) GAME DESIGN DOCUMENT - GDD
-Elaboração e aprovação do Game Design Document (GDD): Este documento tem como objetivo detalhar as diretrizes de desenvolvimento, científicas e técnicas, funcionando como um guia essencial para todas as etapas subsequentes da criação de jogos.
+_Elaboração e aprovação do Game Design Document (GDD): Este documento tem como objetivo detalhar as diretrizes de desenvolvimento, científicas e técnicas, funcionando como um guia essencial para todas as etapas subsequentes da criação de jogos._
 
 **2.1) Desenvolvimento do GDD Inicial**
 > Reunião para a elaboração do GDD inicial: Nesta reunião, será realizado o detalhamento das mecânicas, enredo, personagens, níveis, interface de usuário, arte, sons, wireframes e outros pilares essenciais para o desenvolvimento do jogo, conforme o modelo vigente do GDD.

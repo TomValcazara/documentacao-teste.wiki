@@ -1,4 +1,4 @@
-# 1) Contexto Inicial:
+# 1) Contexto Inicial
 
 **1.1) Proposta:**
 > A proposta e análise de contexto para um novo jogo envolvem a definição das expectativas, seja individualmente ou em grupo, com o objetivo de criar um conceito sólido para o jogo. Esse processo inclui uma análise de um segmento específico do público-alvo, identificando as habilidades que serão trabalhadas, o estilo e o contexto desejados, além de determinar a tecnologia mais adequada para o desenvolvimento.
@@ -13,7 +13,7 @@
 
 ***
 
-# 2) Game Design Document (GDD):
+# 2) Game Design Document (GDD)
 Elaboração e aprovação do Game Design Document (GDD): Este documento tem como objetivo detalhar as diretrizes de desenvolvimento, científicas e técnicas, funcionando como um guia essencial para todas as etapas subsequentes da criação de jogos.
 
 **2.1) Desenvolvimento do GDD Inicial**

@@ -5,11 +5,13 @@
 
 > Essa proposta geralmente é iniciada por um membro do time de gamificação ou do time científico e é discutida em uma reunião inicial (daily) com o restante da equipe.
 
-## 1.2) Ambiente de compartilhamento do projeto:
+**1.2) Ambiente de compartilhamento do projeto:**
 Etapa destinada à criação da pasta de compartilhamento interno do projeto na nuvem (Google Drive), com a respectiva estrutura e documentos modelo:
 Nome do Projeto (Pasta)
 Ficha Técnica (Documento Modelo)
 GDD (Documento Modelo)
+
+***
 
 # 2) Game Design Document (GDD):
 Elaboração e aprovação do Game Design Document (GDD): Este documento tem como objetivo detalhar as diretrizes de desenvolvimento, científicas e técnicas, funcionando como um guia essencial para todas as etapas subsequentes da criação de jogos.

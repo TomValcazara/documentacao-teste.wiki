@@ -59,15 +59,15 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 > > * Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
 
 > **4.1.3) Fluxo de Branches:**
-> **Feats:**
+> > **Feats:**
 > > Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
 > > Exemplo de nome da branch: feat/new-character | feat/version1.
-> **Fixes:**
+> > **Fixes:**
 > > Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
 > > Exemplo de nome da branch: fix/gray-button
-> **Dev:**
+> > **Dev:**
 > > Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
-> **Release:**
+> > **Release:**
 > > Destinada a receber o código concluído, e testado.
 > > Exemplo da descrição da branch: Build Version: 1.2
 

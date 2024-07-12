@@ -132,15 +132,23 @@
 # 7) CONTEÚDOS DA PLATAFORMA
 > Etapa destinada à criação dos conteúdos que serão utilizados na plataforma de lançamento.
 
-**a) Ficha Técnica:**
-> Levantamento e formatação dos dados técnico-científicos do jogo e seus textos informativos. Assim como as suas propriedades que serão alimentadas na plataforma final.
-**b) Elementos Gráficos Complementares:**
-> b.1 ) Ambiente de rewards
+> **a) Ficha Técnica:**
+
+> > Levantamento e formatação dos dados técnico-científicos do jogo e seus textos informativos. Assim como as suas propriedades que serão alimentadas na plataforma final.
+
+> **b) Elementos Gráficos Complementares:**
+
+> > b.1 ) Ambiente de rewards
+
 > > Criação de elementos gráficos para possíveis conteúdos extras para a Loja do Afinando (Sistema monetário interno da plataforma).
-> b.2 ) Ambiente de Achievements
-> > Medalhas aplicáveis ao novo jogo, ou a grupo de jogos.
-> b.3 ) Banner de lançamento
-> > Arte do Banner de divulgação interno da plataforma.
+
+> > b.2 ) Ambiente de Achievements
+
+> > > Medalhas aplicáveis ao novo jogo, ou a grupo de jogos.
+
+> > b.3 ) Banner de lançamento
+
+> > > Arte do Banner de divulgação interno da plataforma.
 
 ***
 

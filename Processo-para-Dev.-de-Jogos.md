@@ -26,58 +26,64 @@ Elaboração e aprovação do Game Design Document (GDD): Este documento tem com
 > Etapa de aprovação do GDD com as novas implementações e correções coletadas após a apresentação do GDD Inicial.
 > Esta etapa pode ser cíclica, envolvendo várias requisições e correções, até que o GDD esteja em conformidade com as expectativas de todos os times e seja homologado como o guia definitivo para o desenvolvimento do jogo.
 
+***
+
 # 3) Banco de Informações Técnico-científico:
 > Esta etapa pode ser desnecessária, dependendo das necessidades do jogo. No entanto, quando necessária, todos os arquivos devem ser armazenados na pasta de compartilhamento interno do projeto na nuvem (Google Drive).
 
 > A elaboração do banco de dados que alimentará os desafios do jogo pode incluir arquivos sonoros ou apenas textos estruturados.
 
+***
+
 # 4) Desenvolvimento do Protótipo:
 
-## 4.1) Repositório para controle de versionamento:
-Criação do ambiente de versionamento (GitHub) na conta “probrain-next”.
-Confirmar com o Victor como esta etapa será implementada, e se ela realmente existirá pelo (GitHub Releases).
+**4.1) Repositório para controle de versionamento:**
+> Criação do ambiente de versionamento (GitHub) na conta “probrain-next”.
+> Confirmar com o Victor como esta etapa será implementada, e se ela realmente existirá pelo (GitHub Releases).
 
-### 4.1.1) Repositório:
-Nome do repositório: nomedogit_tipo_plataforma_nomedojogo
-				Sendo:
-Nome do GIT: neuron
-	Tipos: comics, jogo, áudio, vr, lite
-		Plataforma: godot, unreal, construct2, flash
-	Exemplo: neuron_comics_godot_detetive
+**4.1.1) Repositório:**
+> > Nome do repositório: nomedogit_tipo_plataforma_nomedojogo
+> > Sendo:
+* > > Nome do GIT: neuron
+* > > Tipos: comics, jogo, áudio, vr, lite
+* > > Plataforma: godot, unreal, construct2, flash
+* > > Exemplo: neuron_comics_godot_detetive
 
-### 4.1.2) Branch de Protótipo:
-Branch destinada a receber o projeto padrão para servir como base do desenvolvimento inicial do jogo.
-Nome da branch: Prototype
-Pastas:
-Project (Código do Projeto Padrão)
-Images (Armazenamento de qualquer asset gráfico criado ou manipulado)
-Licenses (Armazenamento de licenças utilizadas para registro legal, tais como licenças tipográficas, de direito de sons e imagens)
-Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
+**4.1.2) Branch de Protótipo:**
+> Branch destinada a receber o projeto padrão para servir como base do desenvolvimento inicial do jogo.
+> Nome da branch: Prototype
+> Pastas:
+* > Project (Código do Projeto Padrão)
+* > Images (Armazenamento de qualquer asset gráfico criado ou manipulado)
+* > Licenses (Armazenamento de licenças utilizadas para registro legal, tais como licenças tipográficas, de direito de sons e imagens)
+* > Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
 
-### 4.1.3) Fluxo de Branches:
-Feats:
-Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-Exemplo de nome da branch: feat/new-character | feat/version1.
-Fixes:
-Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-Exemplo de nome da branch: fix/gray-button
-Dev:
-Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
-Release:
-Destinada a receber o código concluído, e testado.
-Exemplo da descrição da branch: Build Version: 1.2
+**4.1.3) Fluxo de Branches:**
+> **Feats:**
+> Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> Exemplo de nome da branch: feat/new-character | feat/version1.
+> **Fixes:**
+> Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> Exemplo de nome da branch: fix/gray-button
+> **Dev:**
+> Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
+> **Release:**
+> Destinada a receber o código concluído, e testado.
+> Exemplo da descrição da branch: Build Version: 1.2
 
-## 4.2) Desenvolvimento do Protótipo:
-Elaboração do primeiro protótipo jogável, sem a necessidade de artes, efeitos, ou outros detalhes desnecessários para os testes da capacidade do jogo.
+**4.2) Desenvolvimento do Protótipo:**
+> Elaboração do primeiro protótipo jogável, sem a necessidade de artes, efeitos, ou outros detalhes desnecessários para os testes da capacidade do jogo.
 
-## 4.3) Análise clínica:
-Etapa destinada a testes do protótipo pelo time científico com pacientes, e testes de qualidade pelo time de gamificação, com o intuito de recolher feedbacks e melhorias para o jogo.
+**4.3) Análise clínica:**
+> Etapa destinada a testes do protótipo pelo time científico com pacientes, e testes de qualidade pelo time de gamificação, com o intuito de recolher feedbacks e melhorias para o jogo.
 
-## 4.4) Homologação do Protótipo Jogável:
-Com o protótipo devidamente analisado o mesmo será aprovado pelos times para dar continuidade ao seu desenvolvimento.
+**4.4) Homologação do Protótipo Jogável:**
+> Com o protótipo devidamente analisado o mesmo será aprovado pelos times para dar continuidade ao seu desenvolvimento.
 
-# 5) Assets do jogo:
-Elaboração dos assets do jogo, tais como personagens, telas, botões, tipografias e demais necessidades.
+***
+
+**5) Assets do jogo:**
+> Elaboração dos assets do jogo, tais como personagens, telas, botões, tipografias e demais necessidades.
 
 ## 5.1) Criação e edição:
 ### a) Peças gráficas:

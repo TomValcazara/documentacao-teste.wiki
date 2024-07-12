@@ -93,7 +93,7 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 
 ***
 
-**5) ASSETS DO JOGO**
+# 5) ASSETS DO JOGO
 > Elaboração dos assets do jogo, tais como personagens, telas, botões, tipografias e demais necessidades.
 
 **5.1) Criação e edição:**

@@ -140,7 +140,7 @@
 
 > > b.1 ) Ambiente de rewards
 
-> > Criação de elementos gráficos para possíveis conteúdos extras para a Loja do Afinando (Sistema monetário interno da plataforma).
+> > > Criação de elementos gráficos para possíveis conteúdos extras para a Loja do Afinando (Sistema monetário interno da plataforma).
 
 > > b.2 ) Ambiente de Achievements
 

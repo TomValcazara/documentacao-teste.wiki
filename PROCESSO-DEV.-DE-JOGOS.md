@@ -60,16 +60,16 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 
 > **4.1.3) Fluxo de Branches:**
 > > **Feats:**
-> > Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-> > Exemplo de nome da branch: feat/new-character | feat/version1.
+> > > Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> > > Exemplo de nome da branch: feat/new-character | feat/version1.
 > > **Fixes:**
-> > Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-> > Exemplo de nome da branch: fix/gray-button
+> > > Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> > > Exemplo de nome da branch: fix/gray-button
 > > **Dev:**
-> > Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
+> > > Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
 > > **Release:**
-> > Destinada a receber o código concluído, e testado.
-> > Exemplo da descrição da branch: Build Version: 1.2
+> > > Destinada a receber o código concluído, e testado.
+> > > Exemplo da descrição da branch: Build Version: 1.2
 
 **4.2) Desenvolvimento do Protótipo:**
 > Elaboração do primeiro protótipo jogável, sem a necessidade de artes, efeitos, ou outros detalhes desnecessários para os testes da capacidade do jogo.

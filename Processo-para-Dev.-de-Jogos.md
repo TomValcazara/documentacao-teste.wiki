@@ -16,20 +16,20 @@
 # 2) Game Design Document (GDD):
 Elaboração e aprovação do Game Design Document (GDD): Este documento tem como objetivo detalhar as diretrizes de desenvolvimento, científicas e técnicas, funcionando como um guia essencial para todas as etapas subsequentes da criação de jogos.
 
-## 2.1) Desenvolvimento do GDD Inicial
-Reunião para a elaboração do GDD inicial: Nesta reunião, será realizado o detalhamento das mecânicas, enredo, personagens, níveis, interface de usuário, arte, sons, wireframes e outros pilares essenciais para o desenvolvimento do jogo, conforme o modelo vigente do GDD.
+**2.1) Desenvolvimento do GDD Inicial**
+> Reunião para a elaboração do GDD inicial: Nesta reunião, será realizado o detalhamento das mecânicas, enredo, personagens, níveis, interface de usuário, arte, sons, wireframes e outros pilares essenciais para o desenvolvimento do jogo, conforme o modelo vigente do GDD.
 
-## 2.2) Apresentação do GDD Inicial:
-Reunião entre os times científico e de gamificação, onde serão apresentados todos os pontos do GDD Inicial, recolhido feedbacks para implementações de novas demandas ou correções no GDD.
+**2.2) Apresentação do GDD Inicial:**
+> Reunião entre os times científico e de gamificação, onde serão apresentados todos os pontos do GDD Inicial, recolhido feedbacks para implementações de novas demandas ou correções no GDD.
 
-## 2.3) Homologação do GDD:
-Etapa de aprovação do GDD com as novas implementações e correções coletadas após a apresentação do GDD Inicial.
-Esta etapa pode ser cíclica, envolvendo várias requisições e correções, até que o GDD esteja em conformidade com as expectativas de todos os times e seja homologado como o guia definitivo para o desenvolvimento do jogo.
+**2.3) Homologação do GDD:**
+> Etapa de aprovação do GDD com as novas implementações e correções coletadas após a apresentação do GDD Inicial.
+> Esta etapa pode ser cíclica, envolvendo várias requisições e correções, até que o GDD esteja em conformidade com as expectativas de todos os times e seja homologado como o guia definitivo para o desenvolvimento do jogo.
 
 # 3) Banco de Informações Técnico-científico:
-Esta etapa pode ser desnecessária, dependendo das necessidades do jogo. No entanto, quando necessária, todos os arquivos devem ser armazenados na pasta de compartilhamento interno do projeto na nuvem (Google Drive).
+> Esta etapa pode ser desnecessária, dependendo das necessidades do jogo. No entanto, quando necessária, todos os arquivos devem ser armazenados na pasta de compartilhamento interno do projeto na nuvem (Google Drive).
 
-A elaboração do banco de dados que alimentará os desafios do jogo pode incluir arquivos sonoros ou apenas textos estruturados.
+> A elaboração do banco de dados que alimentará os desafios do jogo pode incluir arquivos sonoros ou apenas textos estruturados.
 
 # 4) Desenvolvimento do Protótipo:
 

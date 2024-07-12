@@ -120,9 +120,12 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 
 **6.3) Testes:**
 > **a) Testes de QA:**
-> Testes focados na identificação de problemas técnicos no jogo (bugs), além de inconsistências no código-fonte que possam causar erros ou comportamentos inesperados, comprometendo a funcionalidade fluida do jogo.
+
+> > Testes focados na identificação de problemas técnicos no jogo (bugs), além de inconsistências no código-fonte que possam causar erros ou comportamentos inesperados, comprometendo a funcionalidade fluida do jogo.
+
 > **b) Testes clínicos:**
-> Análise realizada pelo time científico, incluindo estudo de público-alvo, pesquisa de satisfação e coleta de feedbacks sobre usabilidade.
+
+> > Análise realizada pelo time científico, incluindo estudo de público-alvo, pesquisa de satisfação e coleta de feedbacks sobre usabilidade.
 
 ***
 

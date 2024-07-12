@@ -50,26 +50,26 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 > > * Exemplo: neuron_comics_godot_detetive
 
 > **4.1.2) Branch de Protótipo:**
-> Branch destinada a receber o projeto padrão para servir como base do desenvolvimento inicial do jogo.
-> Nome da branch: Prototype
-> Pastas:
-> * Project (Código do Projeto Padrão)
-> * Images (Armazenamento de qualquer asset gráfico criado ou manipulado)
-> * Licenses (Armazenamento de licenças utilizadas para registro legal, tais como licenças tipográficas, de direito de sons e imagens)
-> * Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
+> > Branch destinada a receber o projeto padrão para servir como base do desenvolvimento inicial do jogo.
+> > Nome da branch: Prototype
+> > Pastas:
+> > * Project (Código do Projeto Padrão)
+> > * Images (Armazenamento de qualquer asset gráfico criado ou manipulado)
+> > * Licenses (Armazenamento de licenças utilizadas para registro legal, tais como licenças tipográficas, de direito de sons e imagens)
+> > * Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
 
 > **4.1.3) Fluxo de Branches:**
-**Feats:**
-> Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-> Exemplo de nome da branch: feat/new-character | feat/version1.
-**Fixes:**
-> Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
-> Exemplo de nome da branch: fix/gray-button
-**Dev:**
-> Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
-**Release:**
-> Destinada a receber o código concluído, e testado.
-> Exemplo da descrição da branch: Build Version: 1.2
+> **Feats:**
+> > Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> > Exemplo de nome da branch: feat/new-character | feat/version1.
+> **Fixes:**
+> > Destinada para ser utilizada na manutenção de problemas na funcionalidade do jogo, ou na inconsistência do código fonte, ao final da etapa emitirá um Pool Request para a branch “Dev”.
+> > Exemplo de nome da branch: fix/gray-button
+> **Dev:**
+> > Destinada a receber o código fonte de “Feats” e “Fixes”, sendo o HUB  de conexão do código das partes que trabalharam no projeto. Esta etapa possui como requisito o “code review” por um segundo integrante da equipe, que não seja o responsável original pela tarefa.
+> **Release:**
+> > Destinada a receber o código concluído, e testado.
+> > Exemplo da descrição da branch: Build Version: 1.2
 
 **4.2) Desenvolvimento do Protótipo:**
 > Elaboração do primeiro protótipo jogável, sem a necessidade de artes, efeitos, ou outros detalhes desnecessários para os testes da capacidade do jogo.

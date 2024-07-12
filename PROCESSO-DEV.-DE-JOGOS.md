@@ -36,12 +36,11 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 ***
 
 # 4) DESENVOLVIMENTO DO PROTÓTIPO
-
 **4.1) Repositório para controle de versionamento:**
 > Criação do ambiente de versionamento (GitHub) na conta “probrain-next”.
 > Confirmar com o Victor como esta etapa será implementada, e se ela realmente existirá pelo (GitHub Releases).
 
-**4.1.1) Repositório:**
+> **4.1.1) Repositório:**
 > > Nome do repositório: nomedogit_tipo_plataforma_nomedojogo
 > > Sendo:
 > > * Nome do GIT: neuron
@@ -49,7 +48,7 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 > > * Plataforma: godot, unreal, construct2, flash
 > > * Exemplo: neuron_comics_godot_detetive
 
-**4.1.2) Branch de Protótipo:**
+> **4.1.2) Branch de Protótipo:**
 > Branch destinada a receber o projeto padrão para servir como base do desenvolvimento inicial do jogo.
 > Nome da branch: Prototype
 > Pastas:
@@ -58,7 +57,7 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 > * Licenses (Armazenamento de licenças utilizadas para registro legal, tais como licenças tipográficas, de direito de sons e imagens)
 > * Sounds (Armazenamento de qualquer conteúdo sonoro utilizado)
 
-**4.1.3) Fluxo de Branches:**
+> **4.1.3) Fluxo de Branches:**
 **Feats:**
 > Destinada para ser utilizada no desenvolvimento do projeto, ou em todo e qualquer nova funcionalidade a ser implementada, ao final da etapa emitirá um Pool Request para a branch “Dev”.
 > Exemplo de nome da branch: feat/new-character | feat/version1.

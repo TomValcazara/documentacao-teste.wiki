@@ -155,11 +155,11 @@
 # 8) PREPARAÇÃO DO AMBIENTE DE HOMOLOGAÇÃO
 > Etapa destinada para a configuração do jogo em ambiente de testes controlado.
 > * a) Estruturação de dados de Jogos:
-> > Alimentação da estrutura de dados dos jogos em formato JavaScript Object Notation (JSON), facilitando a transmissão simplificada de dados entre aplicações web. Esses dados são fornecidos pela Ficha Técnica previamente construída.
+> > > Alimentação da estrutura de dados dos jogos em formato JavaScript Object Notation (JSON), facilitando a transmissão simplificada de dados entre aplicações web. Esses dados são fornecidos pela Ficha Técnica previamente construída.
 > * b) Estruturação de dados de Medalhas:
-> > Alimentação da estrutura de dados das Medalhas em formato JavaScript Object Notation (JSON), facilitando a transmissão simplificada de dados entre aplicações web. Esses dados são fornecidos pela Ficha Técnica previamente construída.
+> > > Alimentação da estrutura de dados das Medalhas em formato JavaScript Object Notation (JSON), facilitando a transmissão simplificada de dados entre aplicações web. Esses dados são fornecidos pela Ficha Técnica previamente construída.
 > * c) Transferência de arquivos:
-> > Os arquivos do jogo, incluindo imagens, ficha técnica, JSONs, banners, medalhas e outros elementos relacionados, serão armazenados nos servidores do ambiente de homologação.
+> > > Os arquivos do jogo, incluindo imagens, ficha técnica, JSONs, banners, medalhas e outros elementos relacionados, serão armazenados nos servidores do ambiente de homologação.
 
 ***
 		

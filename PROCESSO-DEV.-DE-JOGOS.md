@@ -42,6 +42,7 @@ _Elaboração e aprovação do Game Design Document (GDD): Este documento tem co
 
 > **4.1.1) Repositório:**
 > > Nome do repositório: nomedogit_tipo_plataforma_nomedojogo
+
 > > Sendo:
 > > * Nome do GIT: neuron
 > > * Tipos: comics, jogo, áudio, vr, lite
